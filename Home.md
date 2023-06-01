@@ -1,3 +1,3 @@
 Welcome to the ubii-node-webbrowser wiki!
 
-[Documentation](https://github.com/SandroWeber/ubii-node-webbrowser/blob/develop/docs/index.html)
+[Documentation](https://sandroweber.github.io/ubii-node-webbrowser/UbiiClientService.html)
